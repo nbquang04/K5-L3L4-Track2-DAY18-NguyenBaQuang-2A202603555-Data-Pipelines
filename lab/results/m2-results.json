@@ -1,0 +1,79 @@
+{
+  "committed": true,
+  "orders_after_commit": [
+    {
+      "shipment_id": "LX-REPORT-001",
+      "depot_id": "HN-CG",
+      "cod_amount_vnd": 620000,
+      "status": "CREATED",
+      "updated_at_ms": 1764665100000
+    }
+  ],
+  "outbox_after_commit": [
+    {
+      "id": "evt-report-001",
+      "aggregatetype": "Shipment",
+      "aggregateid": "LX-REPORT-001",
+      "type": "ShipmentCreated",
+      "payload": "{\"cod_amount_vnd\": 620000, \"depot_id\": \"HN-CG\", \"shipment_id\": \"LX-REPORT-001\", \"status\": \"CREATED\", \"updated_at_ms\": 1764665100000}",
+      "created_at_ms": 1796227650460
+    }
+  ],
+  "rollback_error": "Simulated mid-tx failure",
+  "orders_after_rollback": [],
+  "outbox_after_rollback": [],
+  "routed_messages": [
+    {
+      "topic": "logix.outbox.event.Shipment",
+      "partition": 2,
+      "offset": 0,
+      "key": "LX-REPORT-001",
+      "value": {
+        "shipment_id": "LX-REPORT-001",
+        "depot_id": "HN-CG",
+        "cod_amount_vnd": 620000,
+        "status": "CREATED",
+        "updated_at_ms": 1764665100000
+      },
+      "headers": {
+        "event_id": "evt-route-1",
+        "event_type": "ShipmentCREATED"
+      }
+    },
+    {
+      "topic": "logix.outbox.event.Shipment",
+      "partition": 2,
+      "offset": 1,
+      "key": "LX-REPORT-001",
+      "value": {
+        "shipment_id": "LX-REPORT-001",
+        "depot_id": "HN-CG",
+        "cod_amount_vnd": 620000,
+        "status": "IN_TRANSIT",
+        "updated_at_ms": 1764665100000
+      },
+      "headers": {
+        "event_id": "evt-route-2",
+        "event_type": "ShipmentIN_TRANSIT"
+      }
+    },
+    {
+      "topic": "logix.outbox.event.Shipment",
+      "partition": 2,
+      "offset": 2,
+      "key": "LX-REPORT-001",
+      "value": {
+        "shipment_id": "LX-REPORT-001",
+        "depot_id": "HN-CG",
+        "cod_amount_vnd": 620000,
+        "status": "COD_COLLECTED",
+        "updated_at_ms": 1764665100000
+      },
+      "headers": {
+        "event_id": "evt-route-3",
+        "event_type": "ShipmentCOD_COLLECTED"
+      }
+    }
+  ],
+  "same_partition": true
+}

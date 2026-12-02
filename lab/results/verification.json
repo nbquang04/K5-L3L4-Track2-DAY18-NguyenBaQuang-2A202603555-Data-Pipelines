@@ -1,0 +1,65 @@
+{
+  "checked_at_utc": "2026-12-02T16:07:34.623772+00:00",
+  "git_head_at_check": "a48b062756478b15f392eddf489dfef4789abcc8",
+  "code_status": "uncommitted working tree",
+  "checks": [
+    {
+      "command": [
+        "D:\\Workspace\\VinAI\\K5-L3L4-Track2-DAY18-NguyenBaQuang-2A202603555-Data-Pipelines\\.venv\\Scripts\\python.exe",
+        "lab/tools/check_frozen.py"
+      ],
+      "log": "frozen.txt",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "D:\\Workspace\\VinAI\\K5-L3L4-Track2-DAY18-NguyenBaQuang-2A202603555-Data-Pipelines\\.venv\\Scripts\\python.exe",
+        "lab/src/template.py"
+      ],
+      "log": "smoke.txt",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "D:\\Workspace\\VinAI\\K5-L3L4-Track2-DAY18-NguyenBaQuang-2A202603555-Data-Pipelines\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "lab/tests/autograder",
+        "-v"
+      ],
+      "log": "pytest-core.txt",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "D:\\Workspace\\VinAI\\K5-L3L4-Track2-DAY18-NguyenBaQuang-2A202603555-Data-Pipelines\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "lab/tests/test_edge_cases.py",
+        "lab/tests/test_frozen.py",
+        "-v",
+        "--basetemp=.venv/pytest-handover-edge"
+      ],
+      "log": "pytest-edge.txt",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "D:\\Workspace\\VinAI\\K5-L3L4-Track2-DAY18-NguyenBaQuang-2A202603555-Data-Pipelines\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "-q",
+        "--basetemp=.venv/pytest-handover-all"
+      ],
+      "log": "pytest-all.txt",
+      "exit_code": 0
+    }
+  ],
+  "sha256": {
+    "lab/src/template.py": "ec622871fed7b4527e87db0554533384bcd2f3eb6461ff1589daa334f5dd4a5d",
+    "lab/results/frozen.txt": "d5cbf1a0785e156ae0117df860478bec83a3215d7292e9ee5e2aa75878d1c527",
+    "lab/results/smoke.txt": "3b41e7218dae6be8fdf5b9737fe48b6927713f64e797bb140f386271c799c6c8",
+    "lab/results/pytest-core.txt": "115cff485108e96259a44331621b84373c08ce44d93e4960604648d12610c809",
+    "lab/results/pytest-edge.txt": "05dd66a9beb15ddf1702a4b46c66485950193cb46d3d79dbd2ef6ee0500309da",
+    "lab/results/pytest-all.txt": "b10903eb8d2e369794d63fa4bd598a6824a1e140f03b547c1deb069663a36803",
+    "lab/results/milestone-results.json": "33d6cddee1a3a5b9e2b91959b8d4211c1836d2c81a923a90f9d60e5743a255ed",
+    "lab/results/m2-results.json": "75b94a54c27f00908c0c6769d3f3ae02955e6fc16b44049ad1f98c79fba99dc5"
+  }
+}
